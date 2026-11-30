@@ -5,3 +5,7 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Visa dina kategorier i ett navigeringsfält"
+    settings:
+      hide_on_topic_scroll: "När inställningen är aktiverad döljs navigeringsfältet på datorer när ämnets rubrik fästs i sidhuvudet"
